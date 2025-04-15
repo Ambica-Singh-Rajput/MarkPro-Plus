@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570870660046",
+    "project_id": "markpro-eed27",
+    "storage_bucket": "markpro-eed27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570870660046:web:542e8015ffb05e0b17499f",
+        "android_client_info": {
+          "package_name": "com.markproplus.markproplus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXBGMZFILO8FcIpFltXAM4FUa-XKoNwT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
